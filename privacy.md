@@ -22,7 +22,7 @@ This Privacy Policy explains how **Briefy: AI Note Taker** ("we," "our," or "us"
 
 ## 4. Deleting Your Data
 * You can delete any note inside the app at any time.
-* To delete your account and all cloud data permanently, email us at **agarwalpiyush411@gmail.com** (or tap Delete Account inside the app Settings). We delete everything within 30 days.
+* To delete your account and all cloud data permanently, email us at **briefy.support@gmail.com** (or tap Delete Account inside the app Settings). We delete everything within 30 days.
 
 ## 5. Contact Us
-Questions? Email us anytime at: **agarwalpiyush411@gmail.com**
+Questions? Email us anytime at: **briefy.support@gmail.com**
